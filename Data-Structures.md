@@ -33,13 +33,13 @@ If you are not using DESeq2 to run your analysis, you can easily change the colu
 ### fromLimma()
 This command will generate a BinfTools compatible results object from the output of Limma's _topTable()_. Output is a data frame where **baseMean** is derived from **aveExpr**, **log2FoldChange** is derived from **logFC**, **pvalue** is derived from **P.Value**, and **padj** is derived from **adj.P.Val**. Note that not all columns are carried over from the limma results, so be sure to set a ***new*** variable for this ojbect:
 ```{r}
-res<-topTable(fit, number=Inf)
-res2<-fromLimma(res)
+lim_res<-topTable(fit, number=Inf)
+res<-fromLimma(lim_res)
 ```
 
 ### fromEdgeR()
 This command will generate a BinfTools compatible results object from the output of edgeR's _topTags()_. Output is a data frame where **baseMean** is derived from **logCPM**. The **logCPM** column in edgeR's output is log2(CPM), this is automatically converted to CPM in the _fromEdgeR()_ function. **log2FoldChange** is derived from **logFC**, **pvalue** is dervied from **PValue**, and **padj** is derived from **FDR**. Again, note that not all columns are carried over from the edgeR results, so be sure to set a ***new*** variable for this object:
 ```{r}
-res<-topTags(de, n=Inf)
-res2<-fromEdgeR(res)
+er_res<-topTags(de, n=Inf)
+res<-fromEdgeR(er_res)
 ```
