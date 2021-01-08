@@ -7,8 +7,8 @@ BinfTools will be a growing list of functions for what will hopefully be a varie
 For a Quick Start guide, please refer to the README on the [BinfTools GitHub page](https://github.com/kevincjnixon/BinfTools).
 
 ## Functions
- * [fromLimma()]()
- * [fromEdgeR()]()
+ * [fromLimma()](https://github.com/kevincjnixon/BinfTools/wiki/Data-Structures#fromlimma)
+ * [fromEdgeR()](https://github.com/kevincjnixon/BinfTools/wiki/Data-Structures#fromedger)
  * [GenerateGSEA()]()
  * [MA_Plot()]()
  * [volcanoPlot()]()
