@@ -11,10 +11,10 @@ To learn about how data should be structured for use with BinfTools, click [here
 ## Functions
  * [fromLimma()](https://github.com/kevincjnixon/BinfTools/wiki/Data-Structures#fromlimma)
  * [fromEdgeR()](https://github.com/kevincjnixon/BinfTools/wiki/Data-Structures#fromedger)
- * [GenerateGSEA()]()
+ * [GenerateGSEA()](https://github.com/kevincjnixon/BinfTools/wiki/Gene-Set-Enrichment-Analysis#generategsea)
  * [MA_Plot()]()
  * [volcanoPlot()]()
  * [GO_GEM()]()
  * [zheat()]()
  * [count_plot()]()
- * [gsva_plot()]()
+ * [gsva_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Gene-Set-Enrichment-Analysis#gsva_plot)
