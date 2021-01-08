@@ -32,3 +32,19 @@ Once you have your .rnk file, you can run the GSEA software. It will generate us
 If you follow the protocol outlined in the above link, you may find that there is a group of similar pathways clustered in the enrichment map that are related to the phenotype that you see in your organism. You can subset the gene sets that define those pathways out of the original .gmt files and make your own smaller gmt file containing only the pathways in the cluster and use this to perform a more focused analysis.
 
 ## gsva_plot()
+Once you have your focused .gmt gene set file, we can run _gsva_plot()_. This function runs a single sample gene set enrichment analysis (ssGSEA) using the [normalized count data]() and the custom .gmt file through the _gsva()_ function from the GSVA package. This function uses the normalized count data for each sample to determine an enrichment score for each gene set from the .gmt file for each individual sample. The normalized enrichment scores are then grouped based on each condition and plotted in a violin plot (from _ggplot2_) where pairwise t-tests (corrected for multiple comparisons) are performed to compare the mean normalized enrichment scores between samples. 
+_gsva_plot()_ has the following arguments:
+ * **counts** The normalized gene counts (rows=genes, columns=samples)
+ * **geneset** A list object where each entry is a gene set. Gene nomenclature should match that of the rownames in **counts**
+ * **method** The method for gsva to run. Default is 'ssgsea'. see _?gsva_plot()_ for more options.
+ * **condition** The character vector describing the biological condition for each column in the normalized gene counts
+ * **title** The title of your plot
+ * **compare** A list of character vectors describing specific pairwise comparisons to make. These should match the strings defining **condition**. If left NULL, all possible comparisons will be made.
+
+```{r}
+#You can read in a .gmt file into the proper format for this function using:
+library(qusage)
+geneSet<-read.gmt("geneSet.gmt")
+#Run the gsva_plot()
+gsva_plot(counts=norm_counts, geneset=geneSet, method="ssgsea", condition=cond, title="ssGSEA Results", compare=list(c("WT","KO")))
+```
