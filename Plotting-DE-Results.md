@@ -1,7 +1,21 @@
 # Plotting Differential Expression Results
+Once the differential expression analysis is complete, the next step is to make some plots to visualize the results. Two kinds of plots that can be made with these results are MA plots and volcano plots. BinfTools offers functions to generate and customize these plots:
+ * _MA_Plot()_
+ * _volcanoPlot()_
+
+Both of these functions take the same arguments:
+ * **res** A [results]() object 
+ * **title** The title of the plot
+ * **p** The adjusted p-value threshold for significant genes. Should be _NULL_ if using **pval**
+ * **pval** The raw p-value threshold for significant genes. Should be _NULL_ if using *p*
+ * **FC** The log2 Fold Change threshold for significant genes. Default is 1 (i.e. fold-change of 2). If 0, no line will be drawn.
+ * **lab** A character vector of genes to be labelled with text in the plot. Should match the rownames of **res**.
+ * **col** A character vector of genes to be coloured orange on the plot. This is useful if you wish to visualize a group of related genes on the plots. Should match the rownames of **res**.
+ * **fclim** A number indicating the maximum absolute log2 fold-change limit to plot. In some cases, there can be be outlying genes that show an extreme log2 fold change compared to other genes. If included in the axes of these plots, it can change how all genes look. If this is the case, **fclim** can be specified to restrict the axis showing log2 fold change. Any genes outside of this limit will appear in the figure at the limit as a diamond shape.
+ * **showNum** This is a boolean (TRUE/FALSE) value that indicates whether the number of genes for each group (up, down, no change, total) should be displayed on the figure.
 
 ## MA_Plot()
+An MA plot is a figure with the log2 fold-change in gene expression plotted on the y-axis with the log10 average expression plotted along the x-axis. This figure helps to visualize the relationship between gene expression and the change in gene expression between conditions. With genes passing the significance and fold-change thresholds coloured red (upregulated) and blue (downregulated), it is simple to visualize how the level of gene expression is related to genes that are called differentially expressed.
 
 ## volcanoPlot()
-
-## zheat()
+A volcano plot is a figure with the log2 fold-change in gene expression plotted on the x-axis and the significance (as -log10 p-value) on the y-axis. This figure helps to visualize the relationship between the significance and magnitude in difference in gene expression between conditions.
