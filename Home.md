@@ -15,6 +15,7 @@ To learn about how data should be structured for use with BinfTools, click [here
  * [MA_Plot()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-DE-Results#ma_plot)
  * [volcanoPlot()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-DE-Results#volcanoplot)
  * [GO_GEM()]()
- * [zheat()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-DE-Results#zheat)
+ * [zheat()]()
  * [count_plot()]()
  * [gsva_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Gene-Set-Enrichment-Analysis#gsva_plot)
+ * [getSym()]()
