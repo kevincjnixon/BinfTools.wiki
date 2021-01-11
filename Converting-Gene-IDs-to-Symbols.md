@@ -1,3 +1,5 @@
 ## Converting Gene IDs to Gene Symbols
+If you're working with gene IDs, it can be more useful to include the gene symbol in figures. The _getSym()_ function uses gprofiler2's _gconvert()_ function to convert the symbols used as the rownames of a data frame object (for BinfTools, it's a results or normalized counts object) to find the gene symbols.
 
 ![Finding code for target](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/gprofiler_convert.png)
+To find the correct code to put as the target flag, visit the [gprofiler](https://biit.cs.ut.ee/gprofiler/convert) site, select your organisms and use the dropdown menu to find the code describing the gene IDs used in your dataset. In this example, it's the ENSEMBL gene ID (ENSG). If you're using the ENSEMBL IDs with the version number (i.e. the ENSEMBL ID with a decimal after it, like ENSMUSG00000017167.6), use the code "ENSGV" as **target**.
