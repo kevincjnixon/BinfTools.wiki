@@ -24,3 +24,6 @@ To learn about how data should be structured for use with BinfTools, click [here
  * [clusFigs()]()
  * [clusGO()]()
  * [calcGaps()]()
+
+
+_If you have any problems, questions, or suggestions on improving/adding to BinfTools, leave a comment in the Issues section of the GitHub_
