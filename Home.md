@@ -14,7 +14,7 @@ To learn about how data should be structured for use with BinfTools, click [here
  * [GenerateGSEA()](https://github.com/kevincjnixon/BinfTools/wiki/Gene-Set-Enrichment-Analysis#generategsea)
  * [MA_Plot()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-DE-Results#ma_plot)
  * [volcanoPlot()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-DE-Results#volcanoplot)
- * [GO_GEM()]()
+ * [GO_GEM()](https://github.com/kevincjnixon/BinfTools/wiki/Pathway-Enrichment-Analysis)
  * [zheat()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-Normalized-Counts#zheat)
  * [count_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-Normalized-Counts#count_plot)
  * [gsva_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Gene-Set-Enrichment-Analysis#gsva_plot)
