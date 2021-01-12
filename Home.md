@@ -18,4 +18,4 @@ To learn about how data should be structured for use with BinfTools, click [here
  * [zheat()]()
  * [count_plot()]()
  * [gsva_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Gene-Set-Enrichment-Analysis#gsva_plot)
- * [getSym()]()
+ * [getSym()](https://github.com/kevincjnixon/BinfTools/wiki/Converting-Gene-IDs-to-Symbols)
