@@ -48,3 +48,5 @@ geneSet<-read.gmt("geneSet.gmt")
 #Run the gsva_plot()
 gsva_plot(counts=norm_counts, geneset=geneSet, method="ssgsea", condition=cond, title="ssGSEA Results", compare=list(c("WT","KO")))
 ```
+
+![gsva plot](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/gsva-1.png)
