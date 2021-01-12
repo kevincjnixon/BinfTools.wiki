@@ -17,5 +17,9 @@ Both of these functions take the same arguments:
 ## MA_Plot()
 An MA plot is a figure with the log2 fold-change in gene expression plotted on the y-axis with the log10 average expression plotted along the x-axis. This figure helps to visualize the relationship between gene expression and the change in gene expression between conditions. With genes passing the significance and fold-change thresholds coloured red (upregulated) and blue (downregulated), it is simple to visualize how the level of gene expression is related to genes that are called differentially expressed.
 
+![MA Plot](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/MA_Plot-1.png)
+
 ## volcanoPlot()
 A volcano plot is a figure with the log2 fold-change in gene expression plotted on the x-axis and the significance (as -log10 p-value) on the y-axis. This figure helps to visualize the relationship between the significance and magnitude in difference in gene expression between conditions.
+
+![Volcano Plot](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/volcano-1.png)
