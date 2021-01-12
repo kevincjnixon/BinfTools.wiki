@@ -21,8 +21,9 @@ GO_GEM(up, species="dmelanogaster", bg=rownames(res), source="GO:BP", prefix="GO
 
 This function will generate two figures:
 1) a bar plot of the top ten enriched terms (minimum genes/term = **ts**) with bars showing enrichment and significance of the terms
+![Top ten enriched terms](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/GO-1.png)
 2) a bar plot of the top ten significant terms (maximum 500 genes/term) with bars showing enrichment and significance of the terms
-
+![Top 10 significant terms](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/GO-2.png)
 These figures will be output in the R environment, but also as a pdf named **prefix**.top10.pdf.
 
 The complete analysis results will be output in a .txt file named **prefix**.GO.txt. Columns of interest in this file are as follows:
