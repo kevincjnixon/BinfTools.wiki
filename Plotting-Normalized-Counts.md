@@ -17,9 +17,12 @@ To create a heatmap, use the _zheat()_ function, which uses normalized counts an
 ```{r}
 #If we want to subset the differentially expressed genes for a heatmap
 DEG<-rownames(subset(res, padj<0.05 & abs(log2FoldChange)>log(1.5,2)))
+#Genes to label = top 5 significant DEGs
+genes<-rownames(subset(res[order(res$padj),]))[1:5]
 #Create the heatmap of DEGs
-zheat(genes=DEG, counts=norm_counts, conditions=cond, con="WT", title="DEGs") #All genes will be labeled
+zheat(genes=DEG, counts=norm_counts, conditions=cond, con="WT", title="DEGs", labgenes=genes) 
 ```
+![Heatmap](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/heatmap-1.png)
 
 ## count_plot()
 To create a violin plot comparing normalized counts of a subset of genes between conditions, use _count_plot()_. This function will normalize the counts using either z-score or log10 normalization (recommended is z-score) and perform pairwise t-tests (with multiple correction, if applicable) between conditions. The arguments are as follows:
@@ -34,5 +37,7 @@ To create a violin plot comparing normalized counts of a subset of genes between
 #Look at gene expression between groups for genes involved in a given pathway (from gmt file)
 genes<-unique(unlist(qusage::read.gmt("geneset.gmt")))
 #Make the count plot
-count_plot(counts=norm_counts, scaling="zscore", genes=genes, condition=cond, title="Genes in Gene Set", compare=list(c("WT","KO)))
+count_plot(counts=norm_counts, scaling="zscore", genes=genes, condition=cond, title="Rhodopsin Genes", compare=list(c("WT","KO)))
 ```
+
+![count plot](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/count_plot-1.png)
