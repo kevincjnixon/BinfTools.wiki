@@ -19,3 +19,8 @@ To learn about how data should be structured for use with BinfTools, click [here
  * [count_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-Normalized-Counts#count_plot)
  * [gsva_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Gene-Set-Enrichment-Analysis#gsva_plot)
  * [getSym()](https://github.com/kevincjnixon/BinfTools/wiki/Converting-Gene-IDs-to-Symbols)
+
+## Functions to compare multiple results (Coming soon!)
+ * [clusFigs()]()
+ * [clusGO()]()
+ * [calcGaps()]()
