@@ -20,10 +20,10 @@ To learn about how data should be structured for use with BinfTools, click [here
  * [gsva_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Gene-Set-Enrichment-Analysis#gsva_plot)
  * [getSym()](https://github.com/kevincjnixon/BinfTools/wiki/Converting-Gene-IDs-to-Symbols)
 
-## Functions to compare multiple results (Coming soon!)
- * [clusFigs()]()
- * [clusGO()]()
- * [calcGaps()]()
+## Functions to compare multiple results
+ * [clusFigs()](https://github.com/kevincjnixon/BinfTools/wiki/Comparing-Multiple-Results-Objects#clusfigs)
+ * [clusGO()](https://github.com/kevincjnixon/BinfTools/wiki/Comparing-Multiple-Results-Objects#clusgo)
+ * [calcGaps()](https://github.com/kevincjnixon/BinfTools/wiki/Comparing-Multiple-Results-Objects#calcgaps)
 
 
 _If you have any problems, questions, or suggestions on improving/adding to BinfTools, leave a comment in the Issues section of the GitHub_
