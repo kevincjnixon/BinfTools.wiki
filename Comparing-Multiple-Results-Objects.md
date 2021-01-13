@@ -19,7 +19,7 @@ This is the primary function for clustering your results. This will take the res
 The function will also return a data frame where the rows are genes and each column is the log2 fold change in expression from each comparison in resList. There is also a column named "cluster" which contains the assigned clusters for each gene.
 _clusFigs()_ has the following arguments:
  * **resList** A list (length>1) of results objects (see above)
- * **numClus** An integer indicating the number of k-means clusters to use. Unsure? Check out the [_calcGaps()_]() function below.
+ * **numClus** An integer indicating the number of k-means clusters to use. Unsure? Check out the [_calcGaps()_](https://github.com/kevincjnixon/BinfTools/wiki/Comparing-Multiple-Results-Objects#calcgaps) function below.
  * **title** A character indicating the title of both figures created.
  * **col** A character indicating the RColorBrewer palette name to be used in generating the bar plot. Default is "Dark2".
 
@@ -30,7 +30,7 @@ head(clusRes)
 
 ## clusGO()
 One we have clustered genes based on expression patterns, it's useful to know if there are any pathways, processes, regulating transcriptions factors, etc enriched in any of the clusters. This way, if we are running a time-course analysis, for example, we can identify pathways that are enriched in genes showing certain changes in expression over time. 
-The _clusGO()_ function uses the data frame output from _clusRes()_ to perform the gprofiler pathway enrichment analysis using the [_GO_GEM()_]() function. All output from _clusGO()_ is of the same format as [_GO_GEM()_](), just divided among each of the clusters. _clusGO()_ accepts the same arguments as _GO_GEM()_ however, instead of **geneList**, _clusGO()_ accepts **clusRes** - the output from _clusFigs()_. And additional note: _clusGO()_ will automatically set the background gene list (**bg**) to rownames(clusRes). This can be changed using the *bg* argument if this is not the case.
+The _clusGO()_ function uses the data frame output from _clusRes()_ to perform the gprofiler pathway enrichment analysis using the [_GO_GEM()_](https://github.com/kevincjnixon/BinfTools/wiki/Pathway-Enrichment-Analysis) function. All output from _clusGO()_ is of the same format as [_GO_GEM()_](https://github.com/kevincjnixon/BinfTools/wiki/Pathway-Enrichment-Analysis), just divided among each of the clusters. _clusGO()_ accepts the same arguments as _GO_GEM()_ however, instead of **geneList**, _clusGO()_ accepts **clusRes** - the output from _clusFigs()_. And additional note: _clusGO()_ will automatically set the background gene list (**bg**) to rownames(clusRes). This can be changed using the *bg* argument if this is not the case.
 
 ```{r}
 #Create output directory for clustered GO results:
