@@ -7,7 +7,7 @@ BinfTools offers functions to perform _k_-means clustering for multiple results 
 First, we start with combining our multiple results objects and putting them into a named list. The names will be used in the figures, so make sure they are descriptive enough for you to understand each comparison easily.
 
 ```{r}
-resList<-list(Comparison1=res1, Comparison2=res2)
+resList<-list(Juvenile=res, Mature=res_mature)
 lapply(resList, head)
 ```
 Now that we have our resList object, we can move on to our functions:
@@ -27,7 +27,9 @@ _clusFigs()_ has the following arguments:
 clusRes<-clusFigs(resList, numClus=3, title="Clustered Results")
 head(clusRes)
 ```
+![Clustered Heatmap](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/ClusFig_Heatmap.png)
 
+![Clustered BarPlot](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/ClusFig_BarPlot.png)
 ## clusGO()
 One we have clustered genes based on expression patterns, it's useful to know if there are any pathways, processes, regulating transcriptions factors, etc enriched in any of the clusters. This way, if we are running a time-course analysis, for example, we can identify pathways that are enriched in genes showing certain changes in expression over time. 
 The _clusGO()_ function uses the data frame output from _clusRes()_ to perform the gprofiler pathway enrichment analysis using the [_GO_GEM()_](https://github.com/kevincjnixon/BinfTools/wiki/Pathway-Enrichment-Analysis) function. All output from _clusGO()_ is of the same format as [_GO_GEM()_](https://github.com/kevincjnixon/BinfTools/wiki/Pathway-Enrichment-Analysis), just divided among each of the clusters. _clusGO()_ accepts the same arguments as _GO_GEM()_ however, instead of **geneList**, _clusGO()_ accepts **clusRes** - the output from _clusFigs()_. And additional note: _clusGO()_ will automatically set the background gene list (**bg**) to rownames(clusRes). This can be changed using the *bg* argument if this is not the case.
