@@ -9,6 +9,9 @@ Once differentially expressed genes are determined, pathway enrichment analyses 
  * **iea** Boolean indicating if electronic annotations should be excluded. Default is FALSE.
  * **prefix** A Character vector describing the path and prefix of the output files (should not include any file extensions).
  * **ts** An integer indicating the minimum term size to be used when generating the plot for most enriched terms. Default is 10.
+ * **pdf** A Boolean indicating if the bar plot should be printed to pdf. Default is TRUE.
+ * **fig** A Boolean indicating if the bar plot should be printed to R output. Default is TRUE.
+ * **returnGost** A Boolean indicating if the _gprofiler2_ _gost()_ results should be returned. This is useful when wanting to look at a figure interactively using _gprofiler2::gostplot(gost)_ where the _gost_ object is returned when *returnGost*=TRUE. Default is FALSE.
 
 ```{r}
 #Get the upregulated genes from the results:
