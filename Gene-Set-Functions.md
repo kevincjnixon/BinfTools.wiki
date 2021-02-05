@@ -1,0 +1,1 @@
+To make it easier to generate plots using BinfTools, there are now functions that 
