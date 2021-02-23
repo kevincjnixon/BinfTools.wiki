@@ -1,3 +1,0 @@
-normToGene()
-
-barGene()
