@@ -19,6 +19,8 @@ To learn about how data should be structured for use with BinfTools, click [here
  * [count_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-Normalized-Counts#count_plot)
  * [gsva_plot()](https://github.com/kevincjnixon/BinfTools/wiki/Gene-Set-Enrichment-Analysis#gsva_plot)
  * [getSym()](https://github.com/kevincjnixon/BinfTools/wiki/Converting-Gene-IDs-to-Symbols)
+ * [normToGene()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-Relative-Gene-Expression#normalizing-gene-expression-to-certain-genes)
+ * [barGene()](https://github.com/kevincjnixon/BinfTools/wiki/Plotting-Relative-Gene-Expression#plotting-relative-gene-expression-1)
 
 ## Functions to compare multiple results
  * [clusFigs()](https://github.com/kevincjnixon/BinfTools/wiki/Comparing-Multiple-Results-Objects#clusfigs)
