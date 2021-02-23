@@ -21,10 +21,10 @@ When you're ready to plot the relative gene expression _barGene()_ will create t
  * **col** A character indicating the RColorBrewer palette name to be used. Default is "Dark2".
 
 ```{r}
-#Use raw counts (from DESeq2 object) and normalize to GAPDH and B-Actin expression
-raw_norm<-normToGene(as.data.frame(counts(dds, normalized=F)), norm=c("GAPDH","ACTB"))
+#Use raw counts (from DESeq2 object) and normalize to eIF2B and B-COP expression
+raw_norm<-normToGene(as.data.frame(counts(dds, normalized=F)), norm=c("eIF2B","BCOP"))
 #Plot gene expression relative to "Control" condition
-genes<-c("LDH","DAC","TOY")
+genes<-c("Ldh","MFS3","sls","dysf","tmod","Obp56d","prt","jdp","sNPF")
 barGene(genes=genes, counts=raw_norm, conditions=as.character(dds$condition), title="Relative Gene Expression", norm="Control", eb="sd", returnDat=F)
 ``
 
