@@ -25,6 +25,6 @@ When you're ready to plot the relative gene expression _barGene()_ will create t
 gen_norm<-normToGene(getSym(norm_counts, "counts", species="dmelanogaster", target="FLYBASENAME_GENE"), norm=c("eIF2beta","betaCOP"))
 #Plot gene expression relative to "Control" condition
 genes<-c("Ldh","MFS3","dysf","Obp56d","prt")
-barGene(genes=genes, counts=raw_norm, conditions=as.character(cond), title="Relative Gene Expression", norm="WT", eb="se", returnDat=F)
+barGene(genes=genes, counts=gen_norm, conditions=as.character(cond), title="Relative Gene Expression", norm="WT", eb="se", returnDat=F)
 ``
-
+![Relative Gene Expression](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/RelativeGeneExpression.png)
