@@ -26,5 +26,5 @@ gen_norm<-normToGene(getSym(norm_counts, "counts", species="dmelanogaster", targ
 #Plot gene expression relative to "Control" condition
 genes<-c("Ldh","MFS3","dysf","Obp56d","prt")
 barGene(genes=genes, counts=gen_norm, conditions=as.character(cond), title="Relative Gene Expression", norm="WT", eb="se", returnDat=F)
-``
+```
 ![Relative Gene Expression](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/RelativeGeneExpression.png)
