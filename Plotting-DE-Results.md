@@ -24,3 +24,16 @@ An MA plot is a figure with the log2 fold-change in gene expression plotted on t
 A volcano plot is a figure with the log2 fold-change in gene expression plotted on the x-axis and the significance (as -log10 p-value) on the y-axis. This figure helps to visualize the relationship between the significance and magnitude in difference in gene expression between conditions.
 
 ![Volcano Plot](https://github.com/kevincjnixon/BinfTools/blob/main/README_files/figure-markdown_strict/volcano-1.png)
+
+## NEW! Interactive Plots
+Two new functions have been added to create interactive MA and volcano plots. Run your mouse over a point to see which gene it is representing. This is helpful to quickly browse your results in the context of a figure and can help you plan the final version from _MA_Plot()_ or _volcanoPlot()_:
+
+* _interMA()_ : interactive MA Plot
+* _interVP()_ : interactive volcano Plot
+
+**Arguments:**
+* **res** A results object
+* **title** A Character vector describing the title of the plot
+* **p** A numeric value indicating the adjusted p-value threshold (leave NULL if using **pval**)
+* **pval** A numeric value indicating the p-value threshold (leave NULL if using **p**)
+* **FC** A numeric value indicating the log2FoldChange threshold. Default=1.
