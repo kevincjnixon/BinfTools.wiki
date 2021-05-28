@@ -8,6 +8,10 @@ For a Quick Start guide, please refer to the README on the [BinfTools GitHub pag
 
 To learn about how data should be structured for use with BinfTools, click [here](https://github.com/kevincjnixon/BinfTools/wiki/Data-Structures).
 
+#NEW! exploreData() Function
+New function (still in development) will take your data and generate a Shiny user interface app to explore your RNA-seq data:
+ * [exploreData()](https://github.com/kevincjnixon/BinfTools/wiki/Explore-Data)
+
 ## Functions
  * [fromLimma()](https://github.com/kevincjnixon/BinfTools/wiki/Data-Structures#fromlimma)
  * [fromEdgeR()](https://github.com/kevincjnixon/BinfTools/wiki/Data-Structures#fromedger)
