@@ -1,0 +1,20 @@
+# Explore your RNA-seq data
+
+To make analysis more accessible, use the _exploreData()_ function. The arguments are as follows:
+
+ * **res** a DESeq2 results object or a named list of DESeq2 results objects.
+ * **counts** a normalized count matrix with gene symbols matching the results object or a named list of normalized count matrices
+ * **cond** a character vector of the conditions of each column in the normalized count matrix or a named list of condition character vectors
+
+## Usage
+Simply execute:
+
+```{r}
+exploreData(res=res, counts=norm_counts, cond=cond)
+#or
+exploreData(res=list(Juvenile=res, Mature=mature_res), counts=list(Juvenile=norm_counts, Mature=mature_counts), cond=list(Juvenile=cond, Mature=mature_cond))
+```
+
+And watch as your data comes to life!
+
+More documentation to come...
