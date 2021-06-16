@@ -6,6 +6,14 @@ To make analysis more accessible, use the _exploreData()_ function. The argument
  * **counts** a normalized count matrix with gene symbols matching the results object or a named list of normalized count matrices
  * **cond** a character vector of the conditions of each column in the normalized count matrix or a named list of condition character vectors
 
+### Note:
+ * Be sure to use data with the gene symbol so as it is easy to search for genes of interest and compatible with the g:profiler genesets for the targeted pathway analysis
+ * Be sure to install and load gpGeneSets before use:
+```{r}
+devtools::install_github("kevincjnixon/gpGeneSets")
+library(gpGeneSets)
+```
+
 ## Usage
 Simply execute:
 
