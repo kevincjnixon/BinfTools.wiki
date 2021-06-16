@@ -30,6 +30,7 @@ An example of the results of _exploreData()_ is available with BinfTools. If you
 ```{r}
 devtools::install_github("kevincjnixon/BinfTools", force=T)
 library(BinfTools)
+library(gpGeneSets)
 exploreExample
 ```
 
