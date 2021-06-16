@@ -17,4 +17,12 @@ exploreData(res=list(Juvenile=res, Mature=mature_res), counts=list(Juvenile=norm
 
 And watch as your data comes to life!
 
+An example of the results of _exploreData()_ is available with BinfTools. If you have not recently installed/updated it, reinstall BinfTools to get this example:
+
+```{r}
+devtools::install_github("kevincjnixon/BinfTools", force=T)
+library(BinfTools)
+exploreExample
+```
+
 More documentation to come...
