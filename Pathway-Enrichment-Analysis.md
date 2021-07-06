@@ -1,7 +1,7 @@
 # Pathway Enrichment Analysis
 
 Once differentially expressed genes are determined, pathway enrichment analyses are typically performed to give us an idea as to what pathways, processes, etc are enriched in the data. BinfTools' _GO_GEM()_ function makes use of gprofiler2's _gost()_ function to perform enrichment analyses, make some summary figures and export the results in two formats. To start, _GO_GEM()_ has the following arguments:
- * **geneList** A Character vector of gene symbols or IDs to be analyzed (e.g. up-/down-regulated DEGs)
+ * **geneList** A Character vector or named list of gene symbols or IDs to be analyzed (e.g. up-/down-regulated DEGs). This can also be the output of volcanoPlot() or MA_Plot() when the argument _returnDEG_ is set to TRUE.
  * **species** A Character indicating the species (e.g. "hsapiens", "mmusculus")
  * **bg** A Character vector of genes indicating the background (i.e. all genes that were analyzed). NULL indicates no background and entire genome is used. Use a background if possible.
  * **source** A Character vector indicating the data source to be used. Currently "GO" ("GO:BP", "GO:MF", "GO:CC"), "KEGG", "REAC", "TF", "MIRNA", "CORUM", "HP", "HPA", "WP".
@@ -12,6 +12,8 @@ Once differentially expressed genes are determined, pathway enrichment analyses 
  * **pdf** A Boolean indicating if the bar plot should be printed to pdf. Default is TRUE.
  * **fig** A Boolean indicating if the bar plot should be printed to R output. Default is TRUE.
  * **returnGost** A Boolean indicating if the _gprofiler2_ _gost()_ results should be returned. This is useful when wanting to look at a figure interactively using _gprofiler2::gostplot(gost)_ where the _gost_ object is returned when *returnGost*=TRUE. Default is FALSE.
+ * **writeRes** Boolean indicating if GO.txt results should be written to file 'prefix.GO.txt'
+ * **writeGem** Boolean indicating if gem.txt results should be written to file.
 
 ```{r}
 #Get the upregulated genes from the results:
