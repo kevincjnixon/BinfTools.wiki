@@ -6,6 +6,8 @@ BinfTools will be a growing list of functions for what will hopefully be a varie
 
 For a Quick Start guide, please refer to the README on the [BinfTools GitHub page](https://github.com/kevincjnixon/BinfTools).
 
+I am a usually a little behind on updating the documentation in the Wiki, however the most up-to-date function information can always be found in R help (i.e. ?function())
+
 To learn about how data should be structured for use with BinfTools, click [here](https://github.com/kevincjnixon/BinfTools/wiki/Data-Structures).
 
 # NEW! exploreData() Function
